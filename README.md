@@ -8,8 +8,8 @@ Pre-built installers of latest release can be downloaded from the links below.
 
 ### Windows 64-bit
 
-[![](https://img.shields.io/badge/EXE%20Installer-v3.3.5-blue)](https://github.com/PAIA-Playful-AI-Arena/Paia-Desktop/releases/download/v3.3.5/PAIA.Desktop-3.3.5.Setup.exe)
+[![](https://img.shields.io/badge/EXE%20Installer-v3.3.6-blue)](https://github.com/PAIA-Playful-AI-Arena/Paia-Desktop/releases/download/v3.3.6/PAIA.Desktop-3.3.6.Setup.exe)
 
 ### macOS 64-bit (Apple Silicon)
 
-[![](https://img.shields.io/badge/DMG%20Installer-v3.3.5-red)](https://github.com/PAIA-Playful-AI-Arena/Paia-Desktop/releases/download/v3.3.5/PAIA.Desktop-3.3.5-arm64.dmg)
+[![](https://img.shields.io/badge/DMG%20Installer-v3.3.6-red)](https://github.com/PAIA-Playful-AI-Arena/Paia-Desktop/releases/download/v3.3.6/PAIA.Desktop-3.3.6-arm64.dmg)
